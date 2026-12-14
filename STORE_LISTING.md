@@ -2,82 +2,56 @@
 
 ## Short Description (132 characters max)
 
-Smarter moderation for Bluesky - temporary blocks/mutes that auto-expire, plus tools to review and manage your block list.
+Temporary blocks and mutes for Bluesky that auto-expire, plus bulk post-audience moderation for quotes, reposts, and likes.
 
 ## Detailed Description
 
-Take control of your Bluesky moderation with ErgoBlock. Set temporary blocks and mutes that automatically expire, review old decisions with Amnesty mode, and clean up your block list with powerful management tools.
+Take control of your Bluesky moderation with ErgoBlock. Set temporary blocks and mutes that automatically expire, moderate post audiences in bulk, and keep track of your expiration health from one clean dashboard.
 
 **TEMPORARY BLOCKS & MUTES**
 
-Block or mute someone temporarily - when time's up, it's automatically removed. No more forgetting to unblock people.
+Block or mute someone temporarily — when time's up, it's automatically removed. No more forgetting to unblock people.
 
-• Choose from 1 hour to 1 week durations
-• Works from post menus and profile pages
-• Desktop notifications when blocks expire
+• Choose from 1 hour to 1 week (or 30 days / permanent in Post actions)
+• Works directly from post menus and profile pages on bsky.app
+• Add an expiration timer to existing permanent blocks or mutes without duplicating them
+• Optional delayed blocking and desktop notifications when actions expire
 • Syncs across devices via browser sync
 
-**AMNESTY MODE - Review Past Decisions**
+**POST ACTIONS — Bulk Audience Moderation**
 
-Revisit your blocks and mutes one at a time:
-• See why you blocked them (interaction context)
-• View mutual connections and relationships
-• Keep, remove, or skip with one click
-• Track your review progress over time
+Open Post actions from any post's ••• menu or the Manager dashboard to review who engaged with a post before acting:
+• Explicitly choose Quote authors, Reposters, or Likers and fetch accounts first (fetching never blocks or mutes anyone)
+• Accounts you follow and accounts already blocked or muted are protected by default
+• Exclude individuals before confirming, with explicit audience, count, action, and duration confirmation
+• Durable, stoppable batch runs with per-account outcome receipts and safe Undo for unchanged blocks created by the run
 
-**REVIEW QUEUE - Catch Up on Outside Actions**
+**QT PEEK**
 
-Review blocks and mutes made outside ErgoBlock (Bluesky app, other tools):
-• Automatically detects untracked permanent blocks and mutes
-• Card view for quick review, table view for bulk management
-• Assign durations or keep permanent with one click
-• Backfill button to pull in all pre-existing permanent blocks
-• Brings outside actions under ErgoBlock management
+Reveal concealed (blocked, detached, or deleted) quote embeds directly in your timeline when you want context before engaging.
 
-**MASS OPERATIONS - Clean Up Block Lists**
+**MANAGER DASHBOARD & EXPIRATION HEALTH**
 
-Scan your account for mass-block patterns:
-• Find blocks clustered by shared follows
-• Bulk unblock/unmute with one click
-• Great for cleaning up old mass-block actions
-
-**COPY USER - Bootstrap Your Moderation**
-
-Look up any Bluesky user and selectively copy their blocks or follows to your account. Useful for getting started with moderation based on people you trust.
-
-**LIST AUDIT - Review Moderation Lists**
-
-Review members of your moderation lists using the same Amnesty workflow. Keep your lists curated and up to date.
-
-**MANAGER DASHBOARD**
-
-Full-featured management interface:
-• View all blocks, mutes, and managed lists
-• Search and filter by handle or context
-• See interaction history and relationship info
-• Expandable rows for detailed context
-
-**RELIABILITY**
-
-• Auto-rectification: detects and fixes stuck or failed operations
-• Robust token refresh handling across long sessions
-• Reduced noise from expected errors on cold boot
+Clean, focused management interface with Blocks & Mutes, Post actions, and Settings:
+• View active temporary actions, action history, and expiration times
+• Expiration health panel showing overdue counts, last check status, and one-click "Check now"
+• Collapsed Advanced section with Mass Ops and Copy User tools when you need them
+• Export action history for your records
 
 **PRIVACY FOCUSED**
 
 • All data stays in your browser
 • No external servers, no tracking, no ads
-• Open source - review the code yourself
-• Only communicates with Bluesky's official API
+• Open source — review the code yourself
+• Only communicates with Bluesky's official AT Protocol APIs
 
 **HOW TO USE**
 
 1. Go to bsky.app and log in
 2. Click ••• on any post or profile
-3. Select "Temp Block..." or "Temp Mute..."
-4. Choose duration - it auto-expires!
-5. Click extension icon → "Manage" for advanced features
-6. Check the Review Queue to manage blocks made outside ErgoBlock
+3. Select "Temp Block...", "Temp Mute...", or "Post actions"
+4. Choose a duration — temporary actions auto-expire!
+5. Click the extension icon → "Manage" to view Blocks & Mutes, Post actions, and Settings
 
 **SUPPORT**
 
@@ -93,14 +67,14 @@ Social & Communication
 English
 
 ## Tags/Keywords
-bluesky, block, mute, temporary, moderation, social media, timeout, blocklist, amnesty, review
+bluesky, block, mute, temporary, moderation, social media, timeout, quote sweep, bulk block, qt peek
 
 ---
 
 # Firefox Add-ons Listing
 
 ## Summary (250 characters max)
-Smarter Bluesky moderation: temporary blocks/mutes that auto-expire, Review Queue for outside actions, Amnesty mode to review past decisions, and tools to clean up block lists.
+Temporary blocks and mutes for Bluesky that auto-expire, plus Post actions to review and bulk block or mute quote authors, reposters, and likers with follow protection, expiration health, and QT Peek.
 
 ## Description
 (Same as Chrome detailed description above)
